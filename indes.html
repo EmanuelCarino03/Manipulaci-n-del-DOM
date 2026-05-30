@@ -1,0 +1,69 @@
+```html id="cylu25"
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DOM</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <h1 id="mainTitle" class="text-center">
+        Manipulación del Dom
+    </h1>
+
+    <form class="container mt-4">
+
+        <label for="nameipt">Nombre</label>
+        <input id="nameipt" type="text" class="form-control">
+
+        <div id="nameAlert" class="alert alert-danger mt-2" role="alert" style="display: none;">
+            El nombre debe tener mínimo 3 letras y solo usar letras.
+        </div>
+
+        <br>
+
+        <label for="emailipt">Email</label>
+        <input id="emailipt" type="text" class="form-control">
+
+        <div id="emailAlert" class="alert alert-danger mt-2" role="alert" style="display: none;">
+            Ingresa un email válido.
+        </div>
+
+        <br>
+
+        <label for="ageipt">Edad</label>
+        <input id="ageipt" type="number" class="form-control">
+
+        <div id="ageAlert" class="alert alert-danger mt-2" role="alert" style="display: none;">
+            Ingresa una edad válida.
+        </div>
+
+        <br>
+
+        <button id="formBtn" type="submit" class="btn btn-primary">
+            Mostrar
+        </button>
+
+        <button id="clearBtn" type="button" class="btn btn-secondary">
+            Limpiar
+        </button>
+
+    </form>
+
+    <h2 id="greeting" class="text-center mt-4"></h2>
+
+    <script src="./javascript/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
